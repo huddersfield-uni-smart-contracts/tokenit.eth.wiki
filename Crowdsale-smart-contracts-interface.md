@@ -30,6 +30,7 @@ In the below above, after the token, whitelist and crowdsale contracts (mileston
 
 # Technology 
 
+
 ## How to develop an interface for Crowdsales?
 
 # Arcthitecture
