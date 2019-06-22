@@ -30,6 +30,7 @@ In the below above, after the token, whitelist and crowdsale contracts (mileston
 
 # Technology 
 
+![](https://user-images.githubusercontent.com/25055383/59967131-fa73e400-951d-11e9-9ef4-b6ea6c8b8b1f.png)
 
 ## How to develop an interface for Crowdsales?
 
