@@ -34,7 +34,12 @@ In the below above, after the token, whitelist and crowdsale contracts (mileston
 
 ## How to develop an interface for Crowdsales?
 
+(Rui bit)
+
 # Arcthitecture
+
+(image)
 
 ## Connecting the Crowdsale interface with Ethereum?
 
+(Rui bit)
